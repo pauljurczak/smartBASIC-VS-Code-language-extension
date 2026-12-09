@@ -1,6 +1,6 @@
 # SmartBASIC Language Extension for Visual Studio Code
 
-A Visual Studio Code extension with syntax highlighting for Laird Connectivity's SmartBASIC language.
+A Visual Studio Code extension with syntax highlighting for Laird Connectivity's SmartBASIC language. Forked from read only original with `package.json` modified to work with current VSCode version.
 
 ## SmartBASIC
 
